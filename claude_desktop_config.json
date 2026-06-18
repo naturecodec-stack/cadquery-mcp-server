@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "cadquery": {
+      "command": "C:\\Users\\vbu7\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+      "args": [
+        "C:\\Users\\vbu7\\Desktop\\cadquery_mcp_server\\server.py"
+      ]
+    }
+  }
+}
